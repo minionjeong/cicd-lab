@@ -12,3 +12,5 @@ Practice repository for the 261361 self-study session **DevOps, CI/CD and delive
 
 Follow the lab slides. Use this repo for practice only, not for your team project.
 Protected by ruleset
+
+[![CI](https://github.com/minionjeong/cicd-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/minionjeong/cicd-lab/actions/workflows/ci.yml)
